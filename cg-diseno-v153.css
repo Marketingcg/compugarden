@@ -6067,7 +6067,7 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2-buscar body.cg-store-enabled header
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header #content-desktop .search-content .form-search{max-width:760px!important;margin:0 auto!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products{grid-column:3!important;grid-row:2!important;margin-left:clamp(24px,2.6vw,44px)!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products i,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-trigger i,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links a i{display:none!important}
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links{grid-column:4!important;grid-row:2!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:clamp(12px,1.25vw,21px)!important;margin:0 0 0 clamp(12px,1.25vw,21px)!important;padding:0!important;min-width:0!important;background:none!important;border:0!important}
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links{grid-column:4!important;grid-row:2!important;display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:clamp(10px,1.05vw,18px)!important;margin:0 0 0 clamp(12px,1.25vw,21px)!important;padding:0!important;min-width:0!important;background:none!important;border:0!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>a,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-trigger{height:74px!important;display:inline-flex!important;align-items:center!important;padding:0!important;margin-top:0!important;margin-bottom:0!important;background:none!important;border:0!important;border-radius:0!important;box-shadow:none!important;font-family:inherit!important;font-size:10px!important;font-weight:500!important;letter-spacing:.16em!important;text-transform:uppercase!important;color:#f1f1f5!important;-webkit-text-fill-color:#f1f1f5!important;white-space:nowrap!important;gap:0!important;text-decoration:underline!important;text-decoration-color:transparent!important;text-decoration-thickness:1px!important;text-underline-offset:9px!important;transition:color .2s ease,text-decoration-color .25s ease!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products .cg-nav-products-txt{display:inline!important;font-size:10px!important;font-weight:500!important;letter-spacing:.16em!important;text-transform:uppercase!important;color:inherit!important;-webkit-text-fill-color:currentColor!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products::before,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products::after,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>a::before,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>a::after{content:none!important;display:none!important}
@@ -7643,8 +7643,6 @@ html.dark #cg-cancelacion {
   #checkoutPage #wizard-content .modal-dialog  { max-width: 100% !important; margin: 0 !important; transform: none !important; }
   #checkoutPage #wizard-content .modal-content,
 
-  #checkoutPage .resume-cart-details,
-
   #checkoutPage #formDatosDireccion,
 
   #checkoutPage #register,
@@ -7911,7 +7909,9 @@ html.dark #cg-cancelacion {
   /* ---------- Entrega y Pago: todo dentro de una tarjeta ---------- */
   #checkoutPage #step-shipping-data,
 
-  #checkoutPage #step-payment-data  {
+  #checkoutPage #step-payment-data,
+
+  #checkoutPage #step-resume-data  {
     margin-top: 0 !important;
     padding: 22px 24px 10px !important;
     background: var(--ck-card) !important;
@@ -7990,10 +7990,11 @@ html.dark #cg-cancelacion {
     #checkoutPage:has(aside.cg-ck-side) #wizard-content > section  { grid-column: 1; grid-row: 2; }
     #checkoutPage:has(aside.cg-ck-side) #wizard-content > #wizard-footer  { grid-row: 3; }
     #checkoutPage:has(aside.cg-ck-side) #step-shipping-data,
-    #checkoutPage:has(aside.cg-ck-side) #step-payment-data  { border-top: 0 !important; border-radius: 0 0 14px 14px !important; padding-top: 14px !important; }
+    #checkoutPage:has(aside.cg-ck-side) #step-payment-data,
+    #checkoutPage:has(aside.cg-ck-side) #step-resume-data  { border-top: 0 !important; border-radius: 0 0 14px 14px !important; padding-top: 14px !important; }
     #checkoutPage:has(aside.cg-ck-side) #wizard-content > aside.cg-ck-side  {
-      grid-column: 2; grid-row: 1 / span 3; display: block;
-      position: sticky; top: 110px;
+      grid-column: 2; grid-row: 1 / span 3; display: flex; flex-direction: column;
+      position: sticky; top: 110px; max-height: calc(100vh - 128px);
       padding: 18px 18px 14px;
       background: var(--ck-card); border: 1px solid var(--ck-line); border-radius: 14px;
     }
@@ -8010,7 +8011,8 @@ html.dark #cg-cancelacion {
   #checkoutPage #formDatosDireccion[data-ok="1"]:not([data-edit="1"]) .cg-ck-addr-sum  { display: flex; }
   #checkoutPage #formDatosDireccion[data-ok="1"]:not([data-edit="1"]) > .row  { display: none !important; }
   #checkoutPage .cg-ck-side-t  { margin: 0 0 12px; color: var(--ck-text); font-size: 16px; font-weight: 800; }
-  #checkoutPage .cg-ck-side-l  { list-style: none; margin: 0 0 8px; padding: 0; }
+  #checkoutPage .cg-ck-side-l  { list-style: none; margin: 0 0 8px; padding: 0 4px 0 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; }
+  #checkoutPage .cg-ck-side > :not(.cg-ck-side-l)  { flex: none; }
   #checkoutPage .cg-ck-side-l li  { display: grid; grid-template-columns: 48px 1fr auto; gap: 10px; align-items: center; padding: 9px 0; border-bottom: 1px solid var(--ck-line); }
   #checkoutPage .cg-ck-side-l img  { width: 48px; height: 48px; object-fit: contain; border-radius: 8px; background: #fff; }
   #checkoutPage .cg-ck-side-d  { display: flex; flex-direction: column; min-width: 0; color: var(--ck-text); font-size: 13px; font-weight: 600; line-height: 1.35; }
@@ -8087,9 +8089,16 @@ html.dark #cg-cancelacion {
   #checkoutPage #total-display p  { font-size: 13px; }
 
   /* ---------- Resumen final ---------- */
-  #checkoutPage .resume-cart-details  { padding: 6px 18px !important; margin-bottom: 14px; }
-  #checkoutPage #step-resume-data .cart-actions  { border-top: 0 !important; padding-top: 12px !important; }
-  #checkoutPage #step-resume-data .resumen-producto-box #total > div  { display: grid; gap: 6px; }
+
+  /* ---------- Resumen final ---------- */
+  #checkoutPage .cg-rs-c  { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin: 0 0 12px; padding: 14px 16px; background: var(--ck-card2, rgba(255,255,255,.04)); border: 1px solid var(--ck-line); border-radius: 12px; }
+  #checkoutPage .cg-rs-t  { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+  #checkoutPage .cg-rs-t .cg-ck-lbl  { margin: 0 0 2px; }
+  #checkoutPage .cg-rs-t b  { color: var(--ck-text); font-size: 15px; font-weight: 700; }
+  #checkoutPage .cg-rs-t small  { color: var(--ck-muted); font-size: 13px; }
+  #checkoutPage .cg-ck-cambiar  { min-height: 38px; padding: 0 18px; border: 1px solid var(--ck-line); border-radius: 10px; background: transparent; color: var(--ck-text); font-size: 14px; font-weight: 700; cursor: pointer; }
+  #checkoutPage .cg-ck-cambiar:hover  { border-color: var(--ck-acc); }
+  #checkoutPage .cg-rs-buy  { width: 100%; margin-top: 14px; }
 
   /* ---------- Volver ---------- */
   #checkoutPage #wizard-footer a  {
@@ -8131,8 +8140,6 @@ body:has(#checkoutPage) { overflow-x: hidden; }
   /* Tarjetas: vidrio en modo oscuro y esquinas como el armador */
   #checkoutPage #wizard-content .modal-content,
 
-  #checkoutPage .resume-cart-details,
-
   #checkoutPage #register,
 
   #checkoutPage #login,
@@ -8150,21 +8157,18 @@ body:has(#checkoutPage) { overflow-x: hidden; }
   }
   #checkoutPage #wizard-content .modal-content,
 
-  #checkoutPage .resume-cart-details,
-
   #checkoutPage #register,
 
   #checkoutPage #login,
 
   #checkoutPage #step-shipping-data,
 
-  #checkoutPage #step-payment-data  { border-radius: 18px !important; }
+  #checkoutPage #step-payment-data,
+
+  #checkoutPage #step-resume-data  { border-radius: 18px !important; }
   #checkoutPage .resumen-producto-box  { border-radius: 18px 18px 0 0 !important; }
   #checkoutPage .cart-actions  { border-radius: 0 0 18px 18px !important; }
-  #checkoutPage #step-resume-data #total > div > div > span  { font-size: 24px; font-weight: 800; white-space: nowrap; color: var(--ck-text); }
   html.dark #checkoutPage #wizard-content .modal-content,
-
-  html.dark #checkoutPage .resume-cart-details,
 
   html.dark #checkoutPage #step-shipping-data,
 
@@ -8193,7 +8197,6 @@ body:has(#checkoutPage) { overflow-x: hidden; }
   /* Sin los códigos internos debajo del nombre del producto */
   #checkoutPage .filacarrito .fsz-13,
 
-  #checkoutPage #step-resume-data .filacarrito small  { display: none !important; }
 
   /* Cantidad: un solo control redondeado */
   #checkoutPage .cantidad  { align-items: center; }
@@ -8304,11 +8307,7 @@ body:has(#checkoutPage) { overflow-x: hidden; }
     /* [v2.2] Sin repetir: el total y la cantidad van solo en la barra */
     #checkoutPage #step-cart .resumen-producto-box,
 
-    #checkoutPage #step-resume-data .resumen-producto-box,
-
-    #checkoutPage #step-cart .cart-actions,
-
-    #checkoutPage #step-resume-data .cart-actions  {
+    #checkoutPage #step-cart .cart-actions  {
       background: none !important;
       border: 0 !important;
       -webkit-backdrop-filter: none;
@@ -8318,50 +8317,16 @@ body:has(#checkoutPage) { overflow-x: hidden; }
       margin: 0 !important;
     }
     #checkoutPage #step-cart .resumen-producto-box #titulos-tarjeta,
-
-    #checkoutPage #step-cart .resumen-producto-box #total > div > div,
-
-    #checkoutPage #step-resume-data .resumen-producto-box #total > div > div  { display: none !important; }
-    #checkoutPage #step-cart .resumen-producto-box #total > div,
-
-    #checkoutPage #step-resume-data .resumen-producto-box #total > div  { padding: 0 4px !important; }
+    #checkoutPage #step-cart .resumen-producto-box #total > div > div  { display: none !important; }
+    #checkoutPage #step-cart .resumen-producto-box #total > div  { padding: 0 4px !important; }
     #checkoutPage #step-cart .resumen-producto-box #taxes hr  { display: none; }
-    #checkoutPage #step-cart .cart-actions,
-
-    #checkoutPage #step-resume-data .cart-actions  { justify-content: center !important; gap: 4px; }
+    #checkoutPage #step-cart .cart-actions  { justify-content: center !important; gap: 4px; }
     #checkoutPage #step-cart .carritocontenido > .col-md-4  { margin-top: 10px !important; }
+    #checkoutPage .cg-rs-buy  { display: none !important; }
     #checkoutPage .cg-ck-barra .btnRadius  { min-height: 46px; padding: 0 24px !important; }
     #checkoutPage:has(.cg-ck-barra)  { padding-bottom: 84px !important; }
     /* [v2.1] Resumen final: el botón va en la barra fija */
-    #checkoutPage #step-resume-data .cart-actions > #cart-buy-btn  { display: none !important; }
-    #checkoutPage #step-resume-data .cart-actions  { padding-top: 0 !important; }
     /* Filas compactas: foto | nombre arriba, cantidad y precio abajo */
-    #checkoutPage #step-resume-data .filacarrito:has(img)  {
-      display: grid !important;
-      grid-template-columns: 56px minmax(0, 1fr) auto;
-      grid-template-areas: "img nom nom" "img cant precio";
-      gap: 4px 12px;
-      align-items: center;
-      text-align: left !important;
-      padding: 10px 0 !important;
-    }
-    #checkoutPage #step-resume-data .filacarrito:has(img) > div  {
-      width: auto !important;
-      max-width: none !important;
-      flex: none !important;
-      margin: 0 !important;
-      padding: 0 !important;
-      text-align: left !important;
-    }
-    #checkoutPage #step-resume-data .filacarrito:has(img) > div:nth-child(1)  { grid-area: img; }
-    #checkoutPage #step-resume-data .filacarrito:has(img) > div:nth-child(2)  { grid-area: nom; }
-    #checkoutPage #step-resume-data .filacarrito:has(img) > div:nth-child(3)  { grid-area: cant; }
-    #checkoutPage #step-resume-data .filacarrito:has(img) > div:nth-child(4)  { grid-area: precio; }
-    #checkoutPage #step-resume-data .filacarrito img  { margin: 0 !important; }
-    #checkoutPage #step-resume-data .titproditemcarritoresumen  { display: block; font-size: 13.5px; line-height: 1.35; font-weight: 500; }
-    #checkoutPage #step-resume-data .filacarrito .cantidadCarrito  { color: var(--ck-muted); font-size: 12.5px; }
-    #checkoutPage #step-resume-data .filacarrito .cantidadCarrito::before  { content: "Cant. "; }
-    #checkoutPage #step-resume-data .preciosubtotalitemcarrito  { margin: 0 !important; text-align: right; font-size: 14px !important; }
     html:has(#checkoutPage .cg-ck-barra) body #cg-whatsapp-float  { bottom: calc(84px + env(safe-area-inset-bottom, 0px)) !important; }
   }
   @media (prefers-reduced-motion: reduce) {
