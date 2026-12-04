@@ -4549,11 +4549,6 @@ html:has(#checkoutPage) body {
 html:has(#checkoutPage) #checkoutPage { overflow-anchor: none; }
 
 @media (max-width: 767px) {
-  #checkoutPage #step-cart .carritocontenido > .col-md-4 {
-    order: -1;
-    margin-top: 0 !important;
-    margin-bottom: 14px !important;
-  }
 }
 
 body.cg-store-enabled header.cg-site-header .search-content .gb-search form {
@@ -7538,24 +7533,15 @@ html.dark #cg-cancelacion {
   #checkoutPage .mt-5  { margin-top: 1rem !important; }
   #checkoutPage #wizard-content  { margin-top: 0 !important; }
 
-  /* ---------- Pasos: píldoras numeradas ---------- */
-  #checkoutPage #wizard-nav  { margin: 0 0 16px !important; }
-  #checkoutPage #wizard-nav nav  {
-    flex-direction: row !important;
-    flex-wrap: wrap;
-    align-items: center !important;
-    justify-content: flex-start !important;
-    gap: 10px 18px;
-    padding: 0;
-    border: 0;
-  }
+  /* ---------- Pasos: línea de avance (un tramo por paso; hecho = tinta, actual = magenta) ---------- */
+  #checkoutPage #wizard-nav  { margin: 0 0 20px !important; }
+  #checkoutPage #wizard-nav nav  { display: block !important; padding: 0; border: 0; }
   #checkoutPage #wizard-nav ul  {
     counter-reset: cgpaso;
-    display: flex !important;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: flex-start;
-    gap: 8px;
+    display: grid !important;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);   /* 5 pasos sin cuenta (con Datos), 4 con la sesión iniciada */
+    gap: 6px;
     margin: 0 !important;
     padding: 0 !important;
     list-style: none !important;
@@ -7564,72 +7550,54 @@ html.dark #cg-cancelacion {
   #checkoutPage #wizard-nav ul li  {
     counter-increment: cgpaso;
     position: relative;
-    display: flex !important;
-    align-items: center;
-    gap: 6px;
+    display: block !important;
     width: auto !important;
     height: auto !important;
     margin: 0 !important;
-    padding: 7px 14px !important;
-    background: var(--ck-card2) !important;
+    padding: 10px 0 0 !important;
+    background: none !important;
     background-image: none !important;
-    border: 1px solid var(--ck-line) !important;
-    border-radius: 999px !important;
+    border: 0 !important;
+    border-top: 2px solid var(--ck-line) !important;
+    border-radius: 0 !important;
     clip-path: none !important;
     box-shadow: none !important;
   }
-  #checkoutPage #wizard-nav ul li::before  {
-    content: counter(cgpaso);
-    color: var(--ck-text);
-    opacity: .75;
-    font-size: 12px;
-    font-weight: 800;
-    line-height: 1;
-    position: static !important;
-    clip-path: none !important;
-    background: none !important;
-    border: 0;
-    width: auto !important;
-    height: auto !important;
-    margin: 0 !important;
-    padding: 0 !important;
-    transform: none !important;
-  }
+  #checkoutPage #wizard-nav ul li::before,
   #checkoutPage #wizard-nav ul li::after  { display: none !important; }
   #checkoutPage #wizard-nav ul li p,
-
   #checkoutPage #wizard-nav ul li a  {
+    display: block !important;
     margin: 0 !important;
     padding: 0 !important;
     height: auto !important;
     min-height: 0 !important;
     background: none !important;
-    color: var(--ck-text) !important;
-    opacity: .75;
+    color: var(--ck-muted) !important;
     font-size: 12px !important;
-    font-weight: 800 !important;
-    letter-spacing: .06em;
+    font-weight: 600 !important;
+    letter-spacing: .02em;
     line-height: 1.2 !important;
     text-decoration: none !important;
-    text-transform: uppercase !important;
+    text-transform: none !important;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
-  /* Íconos y flechas del diseño anterior, fuera */
   #checkoutPage #wizard-nav ul li p::before,
- #checkoutPage #wizard-nav ul li p::after,
-
-  #checkoutPage #wizard-nav ul li a::before,
- #checkoutPage #wizard-nav ul li a::after,
-
+  #checkoutPage #wizard-nav ul li a::before  { content: counter(cgpaso) "  "; font-variant-numeric: tabular-nums; opacity: .7; }
+  #checkoutPage #wizard-nav ul li p::after,
+  #checkoutPage #wizard-nav ul li a::after,
   #checkoutPage #wizard-nav ul li img,
- #checkoutPage #wizard-nav ul li i,
- #checkoutPage #wizard-nav ul li svg  { display: none !important; }
-  /* Paso actual */
-  #checkoutPage #wizard-nav ul li.active  { border-color: var(--ck-acc) !important; background: var(--ck-acc-soft) !important; }
-  #checkoutPage #wizard-nav ul li.active::before,
-  #checkoutPage #wizard-nav ul li.active p  { color: var(--ck-acc) !important; opacity: 1; }
+  #checkoutPage #wizard-nav ul li i,
+  #checkoutPage #wizard-nav ul li svg  { display: none !important; }
   /* Pasos hechos (tienen enlace para volver) */
-  #checkoutPage #wizard-nav ul li:has(> a)  { cursor: pointer; }
-  #checkoutPage #wizard-nav ul li a:hover  { color: var(--ck-acc) !important; opacity: 1; }
+  #checkoutPage #wizard-nav ul li:has(> a)  { border-top-color: var(--ck-text) !important; cursor: pointer; }
+  #checkoutPage #wizard-nav ul li > a  { color: var(--ck-text) !important; }
+  #checkoutPage #wizard-nav ul li > a:hover  { color: var(--ck-acc) !important; }
+  /* Paso actual */
+  #checkoutPage #wizard-nav ul li.active  { border-top-color: var(--ck-acc) !important; }
+  #checkoutPage #wizard-nav ul li.active p  { color: var(--ck-text) !important; font-weight: 800 !important; }
   /* Total que se muestra en los pasos 2 a 4 */
   #checkoutPage #total-display  {
     padding: 6px 4px;
@@ -7651,32 +7619,6 @@ html.dark #cg-cancelacion {
     box-shadow: 0 1px 2px rgba(0,0,0,.04) !important;
   }
   #checkoutPage #wizard-content .modal-body  { padding: 16px 20px 6px !important; margin: 0 !important; }
-  #checkoutPage .cg-ck-head  { margin: 0 0 4px; }
-  #checkoutPage .cg-ck-head h1  { margin: 0 !important; color: var(--ck-text) !important; font-size: 18px !important; font-weight: 800 !important; line-height: 1.3 !important; }
-  #checkoutPage .cg-ck-head p  { margin: 2px 0 0 !important; color: var(--ck-muted) !important; font-size: 13px !important; }
-
-  /* Filas de productos */
-  #checkoutPage .filacarrito  {
-    width: 100% !important;
-    margin: 0 !important;
-    padding: 12px 0 !important;
-    border: 0 !important;
-    border-bottom: 1px solid var(--ck-line) !important;
-    border-radius: 0 !important;
-    background: transparent !important;
-  }
-  #checkoutPage .filacarrito:last-child  { border-bottom: 0 !important; }
-  #checkoutPage .filacarrito img  {
-    width: 56px !important;
-    height: 56px !important;
-    padding: 4px;
-    object-fit: contain;
-    background: #fff;
-    border: 1px solid var(--ck-line);
-    border-radius: 10px;
-  }
-  #checkoutPage .filacarrito .fsz-15  { color: var(--ck-text) !important; font-size: 14px !important; font-weight: 600 !important; line-height: 1.35 !important; }
-  #checkoutPage .filacarrito .fsz-13  { margin: 0 !important; color: var(--ck-muted) !important; font-size: 12px !important; }
   #checkoutPage #subtotal p,
  #checkoutPage .preciosubtotalitemcarrito  { color: var(--ck-text) !important; font-size: 14px !important; font-weight: 800 !important; }
 
@@ -8169,10 +8111,7 @@ body:has(#checkoutPage) { overflow-x: hidden; }
 
   html.dark #checkoutPage .form-select  { background-color: var(--ck-soft) !important; }
   html.dark #checkoutPage .form-select option  { background: #1f2126; color: #f3f4f6; }
-
-  /* Letra: menos negrita, con jerarquía (lo que más pesa es el total) */
-  #checkoutPage .cg-ck-head h1  { font-size: 19px !important; font-weight: 700 !important; }
-  #checkoutPage .filacarrito .fsz-15  { font-weight: 500 !important; font-size: 13.5px !important; }
+/* Letra: menos negrita { font-size: 19px !important; font-weight: 700 !important; }
   #checkoutPage #subtotal p,
  #checkoutPage .preciosubtotalitemcarrito  { font-weight: 700 !important; white-space: nowrap; }
   #checkoutPage #titulos-tarjeta .titulo-envio  { font-weight: 700 !important; }
@@ -8183,13 +8122,8 @@ body:has(#checkoutPage) { overflow-x: hidden; }
  #checkoutPage .h6,
  #checkoutPage .checkout-box-item h5,
  #checkoutPage .checkout-box-item h6  { font-weight: 700 !important; }
-
-  /* Sin los códigos internos debajo del nombre del producto */
-  #checkoutPage .filacarrito .fsz-13,
-
-
-  /* Cantidad: un solo control redondeado */
-  #checkoutPage .cantidad  { align-items: center; }
+/* Cantidad: un solo control redondeado */
+  #checkoutPage .cantidad { align-items: center; }
   #checkoutPage .cantidad button  { width: 34px; height: 34px; background: transparent; font-weight: 600; }
   #checkoutPage .cantidad button:first-child  { border-radius: 10px 0 0 10px; }
   #checkoutPage .cantidad button:last-child  { border-radius: 0 10px 10px 0; }
@@ -8235,45 +8169,19 @@ body:has(#checkoutPage) { overflow-x: hidden; }
   /* ---------- Celular ---------- */
   @media (max-width: 767px) {
     #checkoutPage  { padding: 0 12px !important; margin-top: 12px !important; }
-    #checkoutPage #wizard-nav ul  { flex-wrap: nowrap; gap: 6px; }
-    #checkoutPage #wizard-nav ul li  { padding: 7px 12px !important; }
-    #checkoutPage #wizard-nav ul li.active p  { display: block !important; }
-    #checkoutPage #wizard-nav ul li p  { display: none !important; }
-    /* El enlace de los pasos hechos queda invisible sobre la píldora: se sigue pudiendo volver */
-    #checkoutPage #wizard-nav ul li > a  {
-      position: absolute !important;
-      inset: 0;
-      z-index: 1;
-      font-size: 0 !important;
-      color: transparent !important;
-    }
-    #checkoutPage #wizard-nav ul li:has(> a)  { cursor: pointer; }
+    #checkoutPage #wizard-nav ul  { gap: 4px; }
+    /* Celular: solo el número; el paso actual lleva también su nombre */
+    #checkoutPage #wizard-nav ul li p,
+    #checkoutPage #wizard-nav ul li a  { font-size: 0 !important; }
+    #checkoutPage #wizard-nav ul li.active p  { font-size: 12px !important; }
+    #checkoutPage #wizard-nav ul li p::before,
+    #checkoutPage #wizard-nav ul li a::before  { content: counter(cgpaso); font-size: 12px; font-weight: 700; opacity: 1; }
+    #checkoutPage #wizard-nav ul li.active p::before  { content: counter(cgpaso) "  "; }
+    /* El botón flotante de WhatsApp tapaba los campos y la barra del total */
+    html:has(#checkoutPage) #cg-whatsapp-float  { display: none !important; }
     #checkoutPage #wizard-content .modal-body  { padding: 14px 14px 4px !important; }
-    /* Fila de producto en 2 líneas: foto + nombre / cantidad, precio y quitar */
-    #checkoutPage #step-cart .filacarrito  {
-      display: grid !important;
-      grid-template-columns: auto 1fr auto;
-      align-items: center;
-      gap: 10px 12px;
-    }
-    #checkoutPage #step-cart .filacarrito > div  {
-      width: auto !important;
-      max-width: none !important;
-      flex: none !important;
-      margin: 0 !important;
-      padding: 0 !important;
-    }
-    #checkoutPage #step-cart .filacarrito > div:first-child  { grid-column: 1 / -1; }
-    #checkoutPage #step-cart .filacarrito > .cantidad  { grid-column: 1; justify-content: flex-start !important; }
-    #checkoutPage #step-cart .filacarrito > #subtotal  { grid-column: 2; justify-content: flex-end !important; }
-    #checkoutPage #step-cart .filacarrito > div:last-child  { grid-column: 3; }
     #checkoutPage .resumen-producto-box  { margin-top: 4px; }
     #checkoutPage #login  { margin-left: 0; margin-top: 12px; }
-
-    /* [v2.0] Lista primero; el resumen queda debajo (el total y "Continuar" van en la barra fija) */
-    #checkoutPage #step-cart .carritocontenido > .col-md-4  { order: 0 !important; margin-top: 14px !important; margin-bottom: 14px !important; }
-    #checkoutPage #step-cart .cart-actions > .btnRadius  { display: none !important; }
-    #checkoutPage #step-cart .cart-actions  { padding-top: 4px !important; }
     #checkoutPage .cg-ck-barra  {
       display: flex;
       position: fixed;
@@ -8294,24 +8202,6 @@ body:has(#checkoutPage) { overflow-x: hidden; }
     #checkoutPage .cg-ck-barra-t strong,
  #checkoutPage .cg-ck-barra-t strong span  { font-size: 19px !important; font-weight: 800 !important; font-style: normal !important; line-height: 1.2; color: var(--ck-text) !important; white-space: nowrap; }
     #checkoutPage .cg-ck-barra-t small  { font-size: 12px !important; font-style: normal !important; font-weight: 500; color: var(--ck-muted) !important; }
-    /* [v2.2] Sin repetir: el total y la cantidad van solo en la barra */
-    #checkoutPage #step-cart .resumen-producto-box,
-
-    #checkoutPage #step-cart .cart-actions  {
-      background: none !important;
-      border: 0 !important;
-      -webkit-backdrop-filter: none;
-      backdrop-filter: none;
-      box-shadow: none !important;
-      padding: 0 !important;
-      margin: 0 !important;
-    }
-    #checkoutPage #step-cart .resumen-producto-box #titulos-tarjeta,
-    #checkoutPage #step-cart .resumen-producto-box #total > div > div  { display: none !important; }
-    #checkoutPage #step-cart .resumen-producto-box #total > div  { padding: 0 4px !important; }
-    #checkoutPage #step-cart .resumen-producto-box #taxes hr  { display: none; }
-    #checkoutPage #step-cart .cart-actions  { justify-content: center !important; gap: 4px; }
-    #checkoutPage #step-cart .carritocontenido > .col-md-4  { margin-top: 10px !important; }
     #checkoutPage .cg-rs-buy  { display: none !important; }
     #checkoutPage .cg-ck-barra .btnRadius  { min-height: 46px; padding: 0 24px !important; }
     #checkoutPage:has(.cg-ck-barra)  { padding-bottom: 84px !important; }
@@ -15257,4 +15147,89 @@ html body .product:not(.modofila) .contentDescription > .compracantidad { order:
   #checkoutPage #step-customer-data #register .form-registro > .row:has(> .col-md-4),
   #checkoutPage #step-customer-data #register .form-registro > .row:has(> .col-md-6) { grid-template-columns: minmax(0, 1fr); }
   #checkoutPage #step-customer-data #register .form-registro > .row:last-child .button--primary { width: 100%; }
+}
+
+/* v157 (4 dic. 2026): CARRITO rediseñado (aprobado por el usuario en maqueta). Tarjetas con foto grande y etiqueta de pieza, y el total en una tarjeta oscura con brillo de marca. En el celular el total y «Continuar» van fijos abajo. Reemplaza la lista en filas y el panel «Detalle de tu compra» del paso Carrito. */
+#checkoutPage #step-cart.cgc  { padding: 0 !important; }
+#checkoutPage .cgc-head  { display: flex; align-items: baseline; gap: 14px; margin: 0 0 22px; }
+#checkoutPage .cgc-head h1  { margin: 0 !important; color: var(--ck-text) !important; font-size: clamp(28px, 3.4vw, 38px) !important; font-weight: 800 !important; letter-spacing: -.025em; line-height: 1.1; }
+#checkoutPage .cgc-n  { padding: 3px 12px; border-radius: 999px; background: var(--ck-text); color: #fff; font-size: 13px; font-weight: 700; white-space: nowrap; }
+html.dark #checkoutPage .cgc-n  { color: #15171c; }
+#checkoutPage .cgc-grid  { display: grid; grid-template-columns: minmax(0, 1fr) 370px; gap: 34px; align-items: start; }
+#checkoutPage .cgc-items  { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+#checkoutPage .cgc-card  {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr);
+  gap: 14px;
+  padding: 14px;
+  background: var(--ck-card);
+  border: 1px solid var(--ck-line);
+  border-radius: 18px;
+}
+#checkoutPage .cgc-ph  { aspect-ratio: 1; display: grid; place-items: center; overflow: hidden; background: #fff; border: 1px solid rgba(0, 0, 0, .07); border-radius: 12px; }
+#checkoutPage .cgc-ph img  { width: 100%; height: 100%; max-width: none; margin: 0; padding: 8px; object-fit: contain; }
+#checkoutPage .cgc-sin::before  { content: "CG"; color: #9a9a9a; font-size: 34px; font-weight: 800; letter-spacing: -3px; }
+#checkoutPage .cgc-sin::after  { content: "Foto en preparación"; margin-top: -26px; color: var(--ck-acc); font-size: 10px; letter-spacing: .08em; text-transform: uppercase; }
+#checkoutPage .cgc-in  { display: flex; flex-direction: column; min-width: 0; }
+#checkoutPage .cgc-top  { display: flex; justify-content: space-between; align-items: center; }
+#checkoutPage .cgc-tag  { padding: 3px 9px; border-radius: 999px; background: var(--ck-acc-soft); color: var(--ck-acc); font-size: 11.5px; font-weight: 700; }
+#checkoutPage .cgc-x  { display: grid; place-items: center; width: 28px; height: 28px; margin: 0 -4px 0 0; padding: 0; background: none; border: 0; color: var(--ck-muted); cursor: pointer; }
+#checkoutPage .cgc-x:hover,
+#checkoutPage .cgc-x:focus-visible  { color: var(--ck-acc); outline: none; }
+#checkoutPage .cgc-x svg  { width: 18px; height: 18px; }
+#checkoutPage .cgc-nm  { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; margin: 9px 0 0 !important; color: var(--ck-text); font-size: 15px; font-weight: 700; line-height: 1.3; }
+#checkoutPage .cgc-cd  { margin: 3px 0 0 !important; color: var(--ck-muted); font-size: 12px; }
+#checkoutPage .cgc-bt  { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 8px 10px; margin-top: auto; padding-top: 10px; }
+#checkoutPage .cgc-pr  { margin: 0 0 0 auto !important; color: var(--ck-text); font-size: 18px; font-weight: 800; letter-spacing: -.01em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+#checkoutPage .cgc-vaciar  { grid-column: 1 / -1; justify-self: start; width: auto !important; min-width: 0; padding: 4px 0; background: none !important; border: 0 !important; box-shadow: none; white-space: nowrap; color: var(--ck-muted); font-size: 13px; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+#checkoutPage .cgc-vaciar:hover  { color: #dc3545; }
+#checkoutPage .cgc-sum  {
+  position: sticky;
+  top: 96px;
+  padding: 26px;
+  border-radius: 20px;
+  color: #fff;
+  background: radial-gradient(120% 80% at 100% 0%, rgba(210, 63, 134, .55), transparent 60%), radial-gradient(90% 70% at 0% 100%, rgba(110, 70, 210, .4), transparent 60%), #17131c;
+}
+#checkoutPage .cgc-sum h2  { margin: 0 !important; color: rgba(255, 255, 255, .7) !important; font-size: 14px !important; font-weight: 600 !important; }
+#checkoutPage .cgc-tot  { margin: 10px 0 4px !important; color: #fff; font-size: 42px; font-weight: 800; letter-spacing: -.03em; line-height: 1.1; white-space: nowrap; }
+#checkoutPage .cgc-sub  { margin: 0 !important; color: rgba(255, 255, 255, .7); font-size: 13.5px; }
+#checkoutPage .cgc-tax  { margin-top: 12px; color: rgba(255, 255, 255, .7); font-size: 13px; }
+#checkoutPage .cgc-tax ul  { margin: 4px 0 0; padding: 0; list-style: none; text-align: right; }
+#checkoutPage .cgc-go  { display: block; width: 100%; margin: 22px 0 18px; padding: 16px; background: #fff; border: 0; border-radius: 12px; color: #17131c; font-size: 16px; font-weight: 800; cursor: pointer; }
+#checkoutPage .cgc-go:disabled  { opacity: .5; cursor: not-allowed; }
+#checkoutPage .cgc-go-m  { display: none; }
+#checkoutPage .cgc-pts  { display: grid; gap: 11px; margin: 0; padding: 16px 0 0; border-top: 1px solid rgba(255, 255, 255, .14); list-style: none; color: rgba(255, 255, 255, .88); font-size: 13.5px; }
+#checkoutPage .cgc-pts li  { display: flex; align-items: center; gap: 10px; margin: 0; }
+#checkoutPage .cgc-pts li::before  { content: ""; flex: none; width: 7px; height: 7px; border-radius: 50%; background: var(--ck-acc); }
+@media (max-width: 1199px) {
+  #checkoutPage .cgc-items  { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 899px) {
+  #checkoutPage .cgc-grid  { display: block; }
+  #checkoutPage .cgc-card  { grid-template-columns: 92px minmax(0, 1fr); gap: 12px; padding: 12px; }
+  #checkoutPage .cgc-pr  { font-size: 16px; }
+  #checkoutPage .cgc-nm  { font-size: 14px; }
+  #checkoutPage:has(.cgc-sum)  { padding-bottom: 110px !important; }
+  #checkoutPage .cgc-sum  {
+    position: fixed;
+    top: auto;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1100;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    border-radius: 18px 18px 0 0;
+  }
+  #checkoutPage .cgc-sum h2,
+  #checkoutPage .cgc-sub,
+  #checkoutPage .cgc-tax,
+  #checkoutPage .cgc-pts,
+  #checkoutPage .cgc-go-t  { display: none; }
+  #checkoutPage .cgc-tot  { margin: 0 !important; font-size: 24px; }
+  #checkoutPage .cgc-go  { grid-column: 2; grid-row: 1; width: auto; margin: 0; padding: 13px 22px; font-size: 15px; }
+  #checkoutPage .cgc-go-m  { display: inline; }
 }
