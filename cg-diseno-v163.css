@@ -5484,6 +5484,8 @@ html body .divGlobalBluePointFirma p {
 }
 html body .divGlobalBluePointFirma a { color: #8b8e99 !important; text-decoration: none !important; font-weight: 600; transition: color .2s; }
 html body .divGlobalBluePointFirma a span { font-weight: 400; }
+/* v161: se ocultan «Powered by GlobalBluePoint© ERP» y «Diseño by NetOne» (los pone el ERP fuera de las plantillas, con display inline !important, por eso se vacían por tamaño); queda el QR de Data Fiscal */
+html body .divGlobalBluePointFirma #hRef_PoweredBy, html body .divGlobalBluePointFirma #hRef_DesignedBy { width: 0 !important; height: 0 !important; margin: 0 !important; padding: 0 !important; overflow: hidden !important; font-size: 0 !important; }
 html body .divGlobalBluePointFirma a:hover, html body .divGlobalBluePointFirma a:focus-visible { color: #e9e9ee !important; }
 html body .divGlobalBluePointFirma #img_DataFiscal { height: 34px !important; width: auto; vertical-align: middle; border-radius: 3px; }
 html body #divGlobalBluePointFooter, html body .divGlobalBluePointContenedor {
@@ -15194,3 +15196,57 @@ html.dark #checkoutPage .cgc-n  { color: #15171c; }
   #checkoutPage .cgc-go  { grid-column: 2; grid-row: 1; width: auto; margin: 0; padding: 13px 22px; font-size: 15px; }
   #checkoutPage .cgc-go-m  { display: inline; }
 }
+
+/* 40. DISEÑO NUEVO (prueba con llave): html.cg-d2 se activa con ?nuevo=si y se apaga con ?nuevo=no. Si se aprueba, se mueve a las reglas originales y se borra esta sección. */
+html.cg-d2 { --d2-bg: #ffffff; --d2-line: #e3e4e9; }
+html.cg-d2.dark { --d2-bg: #1a1b20; --d2-line: #2a2c33; }
+
+/* tarjetas de producto: planas, un solo marco, sin desenfoque */
+html.cg-d2.cg-d2 body .product { border-radius: 12px !important; background: var(--d2-bg) !important; border: 1px solid var(--d2-line) !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html.cg-d2.cg-d2 body .product .image { border: 0 !important; }
+html.cg-d2.cg-d2 body .product:hover { border-color: color-mix(in srgb, #d03882 55%, transparent) !important; }
+
+/* panel de filtros */
+html.cg-d2.cg-d2.cg-d2 #cgf-root .cgf-panel { border-radius: 12px !important; background: var(--d2-bg) !important; border-color: var(--d2-line) !important; box-shadow: none !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+
+/* portada: slider y atajos con la misma esquina */
+html.cg-d2.cg-d2 body .splide, html.cg-d2.cg-d2 body .cg-spots a { border-radius: 12px !important; overflow: hidden !important; border: 1px solid var(--d2-line) !important; }
+
+/* menús de la barra */
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega,
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2.light body.cg-store-enabled header.cg-site-header .cg-mega { background: #131418 !important; border-bottom: 1px solid #2a2c33 !important; box-shadow: 0 24px 48px rgba(0,0,0,.35) !important; -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega.is-open { -webkit-backdrop-filter: none !important; backdrop-filter: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-grid { grid-auto-rows: auto !important; gap: 0 28px !important; align-content: start !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i { gap: 12px !important; padding: 14px 4px !important; border-radius: 0 !important; background: transparent !important; border: 0 !important; border-bottom: 1px solid #2a2c33 !important; font-weight: 500 !important; color: #f2f3f5 !important; -webkit-text-fill-color: #f2f3f5 !important; box-shadow: none !important; transform: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i:hover,
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i:focus-visible { background: transparent !important; border-bottom-color: #d03882 !important; box-shadow: none !important; transform: none !important; color: #fff !important; -webkit-text-fill-color: #fff !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i .ico { width: 22px !important; height: 22px !important; border-radius: 0 !important; background: transparent !important; border: 0 !important; color: #a9acb4 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i:hover .ico,
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i:focus-visible .ico { background: transparent !important; border: 0 !important; color: #fff !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i .fl { color: #e0508f !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-todo { justify-content: flex-start !important; border: 0 !important; border-bottom: 1px solid #2a2c33 !important; color: #fff !important; -webkit-text-fill-color: #fff !important; font-weight: 600 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-todo .fl { opacity: 1 !important; transform: none !important; }
+
+/* tarjeta de la derecha del menú: texto sobre fondo liso, foto a la derecha */
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f { border-radius: 12px !important; background: #1b1c22 !important; border: 1px solid #2a2c33 !important; box-shadow: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f::before { background: var(--img) right -20px bottom -10px/auto 100% no-repeat !important; opacity: .9 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f::after { content: "" !important; position: absolute !important; inset: 0 !important; z-index: 0 !important; background: linear-gradient(90deg, #1b1c22 0%, #1b1c22 38%, rgba(27,28,34,0) 72%) !important; pointer-events: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f .ft b { font-weight: 600 !important; font-size: 22px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f .ft em { color: #b4b7bf !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f .fc { height: auto !important; padding: 0 !important; border-radius: 0 !important; background: transparent !important; border: 0 !important; font-weight: 500 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f:hover .fc { background: transparent !important; border: 0 !important; color: #fff !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f .fc svg { color: #e0508f !important; }
+
+/* 41. Barra coherente (prueba con llave): sin «Productos», Mini PC y Empresas dentro de sus paneles, Ofertas y Armá tu PC juntos a la derecha, fotos en todas las tarjetas */
+@media (min-width: 900px) {
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-products { width: 0 !important; min-width: 0 !important; padding: 0 !important; margin: 0 !important; overflow: hidden !important; visibility: hidden !important; border: 0 !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a[data-p="5"], html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a[data-p="2"] { display: none !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(1) { order: 90 !important; margin-left: auto !important; color: #e0508f !important; -webkit-text-fill-color: #e0508f !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(2) { order: 91 !important; padding: 7px 14px !important; border: 1px solid #d03882 !important; border-radius: 8px !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(2):hover { background: #d03882 !important; color: #fff !important; -webkit-text-fill-color: #fff !important; }
+}
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f { background: radial-gradient(90% 130% at 100% 100%, rgba(208,56,130,.20), transparent 62%), #1b1c22 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="notebooks"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/nb-loq-v1.webp); }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="mas"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/mas-silla-v1.webp); }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="notebooks"] a.cg-mega-f::before { background-position: right 16px center !important; background-size: auto 78% !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="mas"] a.cg-mega-f::before { background-position: right 30px center !important; background-size: auto 86% !important; }
