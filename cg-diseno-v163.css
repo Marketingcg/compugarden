@@ -15250,3 +15250,6 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="mas"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/mas-silla-v1.webp); }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="notebooks"] a.cg-mega-f::before { background-position: right 16px center !important; background-size: auto 78% !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="mas"] a.cg-mega-f::before { background-position: right 30px center !important; background-size: auto 86% !important; }
+/* «Ver todas…» ya está en la tarjeta de cada panel («Ver todo»): se oculta el recuadro repetido y todos los paneles quedan con la misma altura */
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-todo { display: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-grid { min-height: 153px !important; }
