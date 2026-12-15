@@ -15253,3 +15253,5 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg
 /* «Ver todas…» ya está en la tarjeta de cada panel («Ver todo»): se oculta el recuadro repetido y todos los paneles quedan con la misma altura */
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-todo { display: none !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-grid { min-height: 153px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i .ico svg { width: 20px !important; height: 20px !important; }
+@media (min-width: 900px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(2) { padding: 5px 14px !important; } }
