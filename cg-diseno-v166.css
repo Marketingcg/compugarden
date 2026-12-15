@@ -15237,21 +15237,65 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f:hover .fc { background: transparent !important; border: 0 !important; color: #fff !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f .fc svg { color: #e0508f !important; }
 
-/* 41. Barra coherente (prueba con llave): sin «Productos», Mini PC y Empresas dentro de sus paneles, Ofertas y Armá tu PC juntos a la derecha, fotos en todas las tarjetas */
-@media (min-width: 900px) {
-  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-products { width: 0 !important; min-width: 0 !important; padding: 0 !important; margin: 0 !important; overflow: hidden !important; visibility: hidden !important; border: 0 !important; }
-  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a[data-p="5"], html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a[data-p="2"] { display: none !important; }
-  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(1) { order: 90 !important; margin-left: auto !important; color: #e0508f !important; -webkit-text-fill-color: #e0508f !important; }
-  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(2) { order: 91 !important; padding: 7px 14px !important; border: 1px solid #d03882 !important; border-radius: 8px !important; }
-  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(2):hover { background: #d03882 !important; color: #fff !important; -webkit-text-fill-color: #fff !important; }
-}
+/* 41. Barra coherente (prueba con llave): tres niveles (Productos | equipos | resto) centrados, Ofertas, Armá tu PC y Empresas en la esquina, Mini PC dentro de Computadoras, Más dentro de Productos, panel Productos y Monitores con el mismo estilo */
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f { background: radial-gradient(90% 130% at 100% 100%, rgba(208,56,130,.20), transparent 62%), #1b1c22 !important; }
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="notebooks"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/nb-loq-v1.webp); }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="mas"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/mas-silla-v1.webp); }
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="notebooks"] a.cg-mega-f::before { background-position: right 16px center !important; background-size: auto 78% !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="mas"] a.cg-mega-f::before { background-position: right 30px center !important; background-size: auto 86% !important; }
 /* «Ver todas…» ya está en la tarjeta de cada panel («Ver todo»): se oculta el recuadro repetido y todos los paneles quedan con la misma altura */
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-todo { display: none !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-grid { min-height: 153px !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-i .ico svg { width: 20px !important; height: 20px !important; }
-@media (min-width: 900px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:nth-child(2) { padding: 5px 14px !important; } }
+
+/* enlaces de la barra centrados (Productos se mueve dentro del grupo con la llave) */
+@media (min-width: 900px) {
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links { gap: 10px !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-d2-no { display: none !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-d2-n1 { order: 1 !important; margin-left: auto !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-d2-n2 { order: 2 !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-d2-n3 { order: 3 !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-d2-fin { margin-right: auto !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-d2-esq { order: 4 !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-d2-ini { margin-left: 12px !important; padding-left: 12px !important; background: linear-gradient(rgba(255,255,255,.26), rgba(255,255,255,.26)) left center / 1px 20px no-repeat !important; }
+}
+@media (min-width: 1100px) {
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links { grid-column: 1 / -1 !important; justify-self: center !important; width: 100% !important; max-width: 1400px !important; margin: 0 !important; padding: 0 290px 0 195px !important; box-sizing: border-box !important; pointer-events: none !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > * { pointer-events: auto !important; }
+}
+@media (min-width: 900px) {
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-nav-products { display: inline-flex !important; align-items: center !important; position: static !important; margin: 0 0 0 auto !important; }
+}
+
+/* panel «Productos» con el mismo estilo que los demás: columnas con filas finas, sin la columna Ayuda (está en el pie) */
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"].is-on { align-items: stretch !important; gap: 28px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-cols { flex: 1 1 auto !important; min-width: 0 !important; grid-template-columns: repeat(4, minmax(0, 1fr)) !important; gap: 0 28px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-col:nth-child(5) { display: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-col b { font-size: 12px !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: #a9acb4 !important; margin: 0 0 4px !important; padding: 0 0 10px !important; border-bottom: 1px solid #2a2c33 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-col a { padding: 9px 0 !important; border-bottom: 1px solid #2a2c33 !important; font-size: 14px !important; font-weight: 500 !important; color: #f2f3f5 !important; -webkit-text-fill-color: #f2f3f5 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-col a:hover { border-bottom-color: #d03882 !important; color: #fff !important; -webkit-text-fill-color: #fff !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/video-v3.webp); width: 330px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] a.cg-mega-f::before { background-size: auto 40% !important; background-position: right 8px bottom 20px !important; }
+
+/* barra unificada: mismo texto en todos los enlaces (13 px, peso 500, sin mayúsculas ni espaciado, que es lo que se veía pixelado a 10 px), sin desenfoque sobre las letras; esquina con íconos finos propios */
+@media (min-width: 900px) {
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header nav.cg-nav { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a, html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-nav-products, html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-nav-products *, html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links .cg-nav-trigger { font-size: 13px !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: #e8e9ed !important; -webkit-text-fill-color: #e8e9ed !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a:hover, html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > .cg-nav-products:hover, html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links .cg-nav-trigger:hover, html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links .cg-nav-trigger[aria-expanded="true"] { color: #fff !important; -webkit-text-fill-color: #fff !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a.cg-d2-esq { padding: 0 !important; border: 0 !important; background: none !important; border-radius: 0 !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a.cg-d2-esq[href*="armar"] { padding: 8px 13px !important; border: 1px solid rgba(208, 56, 130, .5) !important; border-radius: 8px !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links > a.cg-d2-esq[href*="armar"]:hover { border-color: #d03882 !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links .cg-d2-ico { display: inline-flex !important; vertical-align: middle !important; margin-right: 7px !important; }
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links .cg-d2-ico svg { width: 17px !important; height: 17px !important; stroke: #e0508f !important; fill: none !important; stroke-width: 1.5 !important; stroke-linecap: round !important; stroke-linejoin: round !important; }
+}
+
+/* panel Monitores: tamaños, resoluciones y tipos reales, una línea por criterio */
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="monitores"] .cg-mega-grid { display: block !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-mega-lineas { display: flex !important; flex-direction: column !important; width: 100% !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-ml { display: flex !important; flex-wrap: wrap !important; align-items: baseline !important; gap: 4px 24px !important; padding: 14px 0 !important; border-bottom: 1px solid #2a2c33 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-ml b { flex: 0 0 96px !important; font-size: 12px !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: #a9acb4 !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-ml a { padding: 2px 0 !important; border-bottom: 1px solid transparent !important; font-size: 15px !important; font-weight: 500 !important; color: #f2f3f5 !important; -webkit-text-fill-color: #f2f3f5 !important; text-decoration: none !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-ml a:hover { border-bottom-color: #d03882 !important; color: #fff !important; -webkit-text-fill-color: #fff !important; }
+
+/* pantallas medianas: todo entra sin esconder Ofertas, con los espacios un poco más justos */
+@media (min-width: 1100px) and (max-width: 1365px) {
+  html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2.cg-d2.cg-d2 body.cg-store-enabled header.cg-site-header .cg-nav-links { gap: 8px !important; padding-right: 270px !important; }
+}
