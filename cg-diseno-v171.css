@@ -6167,15 +6167,12 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega-p.is-on[data-mega="componentes"],html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega-p.is-on[data-mega="perifericos"]{gap:20px!important}
 }
 @media (min-width:900px) and (max-width:1279px){
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>[data-p="2"]{display:none!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f{width:290px!important}
 }
 @media (min-width:900px) and (max-width:1099px){
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>[data-p="4"]{display:none!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f{display:none!important}
 }
 @media (min-width:900px) and (max-width:999px){
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>[data-p="3"]{display:none!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products{margin-left:20px!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>a,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-trigger{letter-spacing:.09em!important}
 }
@@ -15269,8 +15266,9 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-s
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-col b { font-size: 12px !important; font-weight: 500 !important; letter-spacing: 0 !important; text-transform: none !important; color: #a9acb4 !important; margin: 0 0 4px !important; padding: 0 0 10px !important; border-bottom: 1px solid #2a2c33 !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-col a { padding: 9px 0 !important; border-bottom: 1px solid #2a2c33 !important; font-size: 14px !important; font-weight: 500 !important; color: #f2f3f5 !important; -webkit-text-fill-color: #f2f3f5 !important; }
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] .cg-mega-col a:hover { border-bottom-color: #d03882 !important; color: #fff !important; -webkit-text-fill-color: #fff !important; }
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/video-v3.webp); width: 330px !important; }
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] a.cg-mega-f::before { background-size: auto 40% !important; background-position: right 8px bottom 20px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/catalogo-v1.webp); width: 330px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="productos"] a.cg-mega-f::before { background-size: 104% auto !important; background-position: right -4px bottom 50px !important; }
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-mega-p[data-mega="notebooks"] a.cg-mega-f { --img: url(https://cdn.jsdelivr.net/gh/Marketingcg/compugarden@main/bottom-boxes/notebooks-v1.webp); }
 
 /* barra unificada: mismo texto en todos los enlaces (13 px, peso 500, sin mayúsculas ni espaciado, que es lo que se veía pixelado a 10 px), sin desenfoque sobre las letras; esquina con íconos finos propios del mismo color que el texto (sin recuadros ni magenta; solo líneas finas que separan Ofertas y Empresas, como en Maximus) */
 @media (min-width: 900px) {
@@ -15294,4 +15292,13 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-s
 /* pantallas medianas: todo entra sin esconder Ofertas, con los espacios un poco más justos */
 @media (min-width: 1100px) and (max-width: 1365px) {
   html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-nav-links { gap: 8px !important; padding-right: 270px !important; }
+}
+/* La barra se adapta al ancho REAL del encabezado (no al de la ventana): si no entra, se ocultan primero Empresas y Monitores, luego Notebooks, Computadoras, Periféricos y Componentes; Productos, Ofertas y Armá tu PC no se ocultan. Todo lo oculto sigue en el panel Productos. */
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header { container: cgh / inline-size !important; }
+@media (min-width: 900px) {
+  @container cgh (max-width: 1279px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-p="2"] { display: none !important; } }
+  @container cgh (max-width: 1099px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-p="4"] { display: none !important; } }
+  @container cgh (max-width: 999px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-p="3"] { display: none !important; } }
+  @container cgh (max-width: 859px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="2"] { display: none !important; } }
+  @container cgh (max-width: 779px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="1"] { display: none !important; } }
 }
