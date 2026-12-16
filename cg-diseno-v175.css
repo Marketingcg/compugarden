@@ -15302,3 +15302,8 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-s
   @container cgh (max-width: 899px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="2"] { display: none !important; } }
   @container cgh (max-width: 839px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="1"] { display: none !important; } }
 }
+/* 42. Botón «Generar presupuesto (PDF)» de la ficha de una PC armada con stock (cg-presupuesto): texto simple, sin caja, como los de la compra del armador */
+html:root body .cg-presu-btn { display: block; width: fit-content; margin: 2px auto 8px; padding: 6px 0; border: 0; background: none; color: #d03882; font: 600 13px/1.3 Manrope, sans-serif; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(208, 56, 130, .45); }
+html:root body .cg-presu-btn:hover { text-decoration-color: currentColor; }
+html:root body .cg-presu-btn:focus-visible { outline: 2px solid #d03882; outline-offset: 3px; border-radius: 4px; }
+
