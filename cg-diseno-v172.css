@@ -6167,15 +6167,12 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega-p.is-on[data-mega="componentes"],html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega-p.is-on[data-mega="perifericos"]{gap:20px!important}
 }
 @media (min-width:900px) and (max-width:1279px){
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>[data-p="2"]{display:none!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f{width:290px!important}
 }
 @media (min-width:900px) and (max-width:1099px){
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>[data-p="4"]{display:none!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-mega a.cg-mega-f{display:none!important}
 }
 @media (min-width:900px) and (max-width:999px){
-html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>[data-p="3"]{display:none!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products{margin-left:20px!important}
 html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-products,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links>a,html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-trigger{letter-spacing:.09em!important}
 }
@@ -15295,4 +15292,13 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-s
 /* pantallas medianas: todo entra sin esconder Ofertas, con los espacios un poco más justos */
 @media (min-width: 1100px) and (max-width: 1365px) {
   html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header .cg-nav-links { gap: 8px !important; padding-right: 270px !important; }
+}
+/* La barra se adapta al ancho REAL del encabezado (no al de la ventana): si no entra, se ocultan primero Empresas y Monitores, luego Notebooks, Computadoras, Periféricos (bajo 900 px) y Componentes (bajo 840 px); Productos, Ofertas y Armá tu PC no se ocultan. Todo lo oculto sigue en el panel Productos. */
+html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-site-header { container: cgh / inline-size !important; }
+@media (min-width: 900px) {
+  @container cgh (max-width: 1279px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-p="2"] { display: none !important; } }
+  @container cgh (max-width: 1099px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-p="4"] { display: none !important; } }
+  @container cgh (max-width: 999px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-p="3"] { display: none !important; } }
+  @container cgh (max-width: 899px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="2"] { display: none !important; } }
+  @container cgh (max-width: 839px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="1"] { display: none !important; } }
 }
