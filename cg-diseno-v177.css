@@ -15302,8 +15302,13 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-s
   @container cgh (max-width: 899px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="2"] { display: none !important; } }
   @container cgh (max-width: 839px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="1"] { display: none !important; } }
 }
-/* 42. Botón «Generar presupuesto (PDF)» de la ficha de una PC armada con stock (cg-presupuesto): texto simple, sin caja, como los de la compra del armador */
-html:root body .cg-presu-btn { display: inline-block; margin: 0 0 8px; padding: 6px 0; border: 0; background: none; color: #d03882; font: 600 13px/1.3 Manrope, sans-serif; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-color: rgba(208, 56, 130, .45); }
-html:root body .cg-presu-btn:hover { text-decoration-color: currentColor; }
-html:root body .cg-presu-btn:focus-visible { outline: 2px solid #d03882; outline-offset: 3px; border-radius: 4px; }
-
+/* 42. Acciones de la ficha de una PC armada (cg-acciones-pc): presupuesto, copiar link y WhatsApp, tres círculos de trazo fino en columnas iguales, centrados bajo «Comprar ahora». Sin recuadros: el foco se marca con un aro redondo en el círculo. */
+html:root body .cg-acc { display: grid; grid-template-columns: repeat(auto-fit, minmax(0, 1fr)); margin: 16px 0 0; }
+html:root body .cg-acc-i { display: flex; flex-direction: column; align-items: center; gap: 7px; min-width: 0; margin: 0; padding: 0; border: 0; background: none; color: var(--dt-t, #111318); font: 600 12.5px/1.2 Manrope, sans-serif; text-decoration: none; white-space: nowrap; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+html:root body .cg-acc-i i { display: grid; place-items: center; width: 44px; height: 44px; border: 1px solid rgba(208, 56, 130, .45); border-radius: 50%; color: #d03882; transition: background-color .15s, border-color .15s; }
+html:root body .cg-acc-i svg { width: 18px; height: 18px; }
+html:root body .cg-acc-wa i { border-color: rgba(31, 170, 89, .5); color: #1faa59; }
+html:root body .cg-acc-i:hover i { border-color: #d03882; background: rgba(208, 56, 130, .07); }
+html:root body .cg-acc-wa:hover i { border-color: #1faa59; background: rgba(31, 170, 89, .07); }
+html:root body .cg-acc-i:focus { outline: 0; }
+html:root body .cg-acc-i:focus-visible i { outline: 2px solid currentColor; outline-offset: 2px; }
