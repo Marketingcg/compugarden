@@ -5186,7 +5186,7 @@ html:not(.dark) #detalle { --cgx-vidrio: rgba(255, 255, 255, .78); --cgx-vidrio2
 }
 html.dark #detalle {
   --dt-t: #f2f3f5; --dt-t2: #d4d7dd; --dt-m: #9aa3af;
-  --dt-bg: #1d1f24; --dt-soft: #23262d; --dt-line: #2c2f36; --dt-btn: #2a2d35; --dt-btn-h: #343843;
+  --dt-bg: #1d1f24; --dt-soft: #23262d; --dt-line: #2c2f36; --dt-btn: #4b505d; --dt-btn-h: #5a5f6d;
 }
 
 html body #detalle h1.prod-titulo { color: var(--dt-t) !important; font: 800 26px/1.2 "Manrope", Arial, sans-serif !important; letter-spacing: -.015em; margin: 6px 0 0 !important; }
@@ -15302,16 +15302,29 @@ html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2:root:root body.cg-store-enabled header.cg-s
   @container cgh (max-width: 899px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="2"] { display: none !important; } }
   @container cgh (max-width: 839px) { html.cg-hdr2.cg-hdr2.cg-hdr2.cg-hdr2 body.cg-store-enabled header.cg-site-header .cg-nav-links > [data-q="1"] { display: none !important; } }
 }
-/* 42. Acciones de la ficha de una PC armada CON stock (cg-acciones-pc): presupuesto, copiar link y WhatsApp, tres píldoras sólidas iguales (fondo --dt-btn, sin vidrio), con el ícono de trazo fino en magenta suave, agrupadas y centradas bajo «Comprar ahora». El foco se marca con un aro magenta. */
-html:root body .cg-acc { display: flex; justify-content: center; gap: 8px; margin: 16px 0 0; }
-html:root body .cg-acc-i { flex: 0 0 auto; display: flex; flex-direction: row; align-items: center; gap: 7px; height: 46px; min-width: 0; margin: 0; padding: 0 16px; border: 0; border-radius: 999px; background: var(--dt-btn, #e8eaee); color: var(--dt-t, #111318); font: 700 14px/1 Manrope, sans-serif; text-decoration: none; white-space: nowrap; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .15s; }
-html:root body .cg-acc-i i { display: grid; place-items: center; color: #d03882; }
-html:root body .cg-acc-i svg { width: 20px; height: 20px; }
+/* 42. Acciones de la ficha de una PC armada CON stock (cg-acciones-pc): presupuesto, copiar link y WhatsApp, tres píldoras sólidas iguales (fondo --dt-btn, sin vidrio, más claro en oscuro), con el ícono de trazo fino en magenta suave y el de WhatsApp en verde suave, agrupadas y centradas bajo «Comprar ahora». El foco se marca con un aro magenta. */
+html:root body .cg-acc { display: flex; justify-content: center; gap: 8px; margin: 10px 0 0; }
+html:root body .cg-acc-i { flex: 0 0 auto; display: flex; flex-direction: row; align-items: center; gap: 7px; height: 40px; min-width: 0; margin: 0; padding: 0 15px; border: 0; border-radius: 999px; background: var(--dt-btn, #e8eaee); color: var(--dt-t, #111318); font: 700 14px/1 Manrope, sans-serif; text-decoration: none; white-space: nowrap; cursor: pointer; -webkit-tap-highlight-color: transparent; transition: background-color .15s; }
+html:root body .cg-acc-i i { display: grid; place-items: center; color: #e0508f; }
+html:root body .cg-acc-wa i { color: #2bb463; }
+html:root body .cg-acc-i svg { width: 19px; height: 19px; }
 html:root body .cg-acc-i:hover { background: var(--dt-btn-h, #dde0e6); }
 html:root body .cg-acc-i:focus { outline: 0; }
 html:root body .cg-acc-i:focus-visible { outline: 2px solid #d03882; outline-offset: 2px; }
 @media (max-width: 420px) {
-  html:root body .cg-acc { gap: 6px; }
-  html:root body .cg-acc-i { padding: 0 9px; gap: 5px; font-size: 12.5px; }
-  html:root body .cg-acc-i svg { width: 17px; height: 17px; }
+  html:root body .cg-acc { gap: 6px; margin: 8px 0 0; }
+  html:root body .cg-acc-i { height: 36px; padding: 0 9px; gap: 5px; font-size: 12.5px; }
+  html:root body .cg-acc-i svg { width: 16px; height: 16px; }
 }
+/* 43. Motivo del Outlet (lo escribe el usuario en el módulo Outlet de la central; vive en la ficha como <div class="cg-om"><p>texto</p></div>, justo al abrir la ficha): tarjeta ámbar SÓLIDA (sin vidrio), a todo el ancho y primera. El título y el ícono salen de este CSS. */
+#detalle .cgf .cg-om { grid-column: 1 / -1; padding: 20px 22px; border: 1px solid rgba(227, 166, 60, .6); border-radius: 16px; background: #3a2f1c; }
+html:not(.dark) #detalle .cgf .cg-om { background: #fbefd6; }
+#detalle .cgf .cg-om:before { content: "Motivo del Outlet"; display: block; margin: 0 0 10px; padding-left: 26px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e8ae42' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5M12 8h.01'/%3E%3C/svg%3E") no-repeat left center / 18px 18px; font: 800 11.5px/18px "Manrope", Arial, sans-serif; letter-spacing: .18em; text-transform: uppercase; color: #e8ae42; }
+html:not(.dark) #detalle .cgf .cg-om:before { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23a86a08' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5M12 8h.01'/%3E%3C/svg%3E"); color: #a86a08; }
+html body #detalle #solapas .tab-pane .cg-om p { margin: 0; font: 600 16px/1.5 "Manrope", Arial, sans-serif; color: var(--dt-t, #111318); }
+
+/* 44. Etiqueta «Outlet» en las tarjetas. La pone cg-repetidos-y-filtros (v4.14) en la foto de todo producto cuyo nombre dice Outlet o que está en la página Outlet. Pastilla ámbar sólida (la misma gama de la tarjeta «Motivo del Outlet») arriba a la izquierda; con oferta se corre para no tapar el moño de Navidad (a la derecha de él) ni la cinta diagonal «Oferta» (a la derecha de ella). */
+.product .image .cg-ox { position: absolute; z-index: 5; top: 8px; left: 8px; display: inline-flex; align-items: center; gap: 5px; padding: 5px 9px 5px 7px; border: 1px solid rgba(227, 166, 60, .6); border-radius: 999px; background: #3a2f1c; color: #e8ae42; font: 800 10px/1 "Manrope", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; pointer-events: none; }
+.product .image .cg-ox:before { content: ""; width: 12px; height: 12px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23e8ae42' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3 12V4h8l9 9-8 8z'/%3E%3Ccircle cx='7.5' cy='8.5' r='1'/%3E%3C/svg%3E") center / 12px no-repeat; }
+html.cg-nav .product.cg-en-oferta .image .cg-ox { top: 6px; left: 38px; }
+html:not(.cg-nav) .product.cg-en-oferta .image .cg-ox { top: 8px; left: auto; right: 44px; }
