@@ -15331,5 +15331,5 @@ html:not(.cg-nav) .product.cg-en-oferta .image .cg-ox { top: 8px; left: auto; ri
 #detalle .sp-wrap > .cg-ox { top: 14px; left: 14px; gap: 6px; padding: 7px 13px 7px 10px; font-size: 12px; }
 #detalle .sp-wrap > .cg-ox:before { width: 15px; height: 15px; background-size: 15px; }
 
-/* v186 (18 dic. 2026): EXCEPCION TEMPORAL - la foto de PC-Gamer-CG-13 es el anuncio con sus propios textos: no se dibuja el recuadro de componentes encima. Pendiente quitar (ESTADO.md). */
-.cg-pcd-box:has(img[src*="/pc-fotos/91663/"],img[src*="/PC-Gamer-CG-13_"])>.cg-pcd{display:none}
+/* v186 (18 dic. 2026): EXCEPCION TEMPORAL - la foto de PC-Gamer-CG-13 (ITEM_ID 91663) es el anuncio con sus propios textos: no se dibuja el recuadro de componentes encima. Pendiente quitar (ESTADO.md). */
+html:has(link[rel=canonical][href*="ITEM_ID=91663/"]) #detalle .sp-wrap .cg-pcd,.product:has(a[href*="ITEM_ID=91663/"]) .cg-pcd{display:none}
